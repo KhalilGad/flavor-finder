@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- start header -->
+    <header class="fixed-top">
+        <div class="container ">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+                    <a class="navbar-brand d-flex" href="#">
+                        <div class="box-icon me-3"><i class="fa-solid fa-utensils"></i></div>
+                        <div class="text-logo">
+                            <h1 class="logo">What's For Dinner</h1>
+                            <span class="span-logo">Your daily meal inspiration</span>
+                        </div>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link " aria-current="page" href="#"><i
+                                        class="fa-solid fa-bookmark"></i> <span class="span-none">Saved Recipes</span></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#"><i class="fa-solid fa-clock-rotate-left"></i> <span class="span-none"> Recent</span></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#"><i class="fa-solid fa-gear"></i> <span class="span-none"> Settings</span></a>
+                            </li>
+                            <li>
+                                <img class="img-head" src="images/avatar-2.jpg" alt="man"> <span class="span-none"> Profile</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- end header -->
+
+    <!-- start-main -->
+    <main>
+        <!-- <div class="container">
+            <div class="parent rounded-4 overflow-hidden d-flex">
+                <div class="child-1 position-relative">
+                    <img class="" src="images/photo-2avif.avif" alt="photo">
+                    <div class="raite position-absolute">
+                        <i class="fa-solid fa-star"></i>
+                        <p>4.8 <span>(234 reviews)</span></p>
+                    </div>
+                    <div
+                        class="time-cook position-absolute px-5 py-4 rounded-4 d-flex justify-content-between align-items-center ">
+                        <div class="child">
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Prep Time</span>
+                            <p>30 min</p>
+                        </div>
+                        <div class="child">
+                            <i class="red fa-solid fa-fire-burner"></i>
+                            <span>Cook Time</span>
+                            <p>60 min</p>
+                        </div>
+                        <div class="child">
+                            <i class="blue fa-solid fa-users"></i>
+                            <span>Servings</span>
+                            <p>4 people</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="child-2">
+                    <span class="one">Intermediate</span>
+                    <span class="two">Mediterranean</span>
+                    <div class="box-text d-flex justify-content-between">
+                        <div>
+                            <h2>Greek Moussaka</h2>
+                            <p>Traditional layered eggplant casserole with lamb</p>
+                        </div>
+                        <div class="d-flex">
+                            <div class="box-icon-2">
+                                <i class="fa-solid fa-bookmark"></i>
+                            </div>
+                            <div class="box-icon-2">
+                                <i class="fa-solid fa-diagram-project"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="box-error rounded-4 d-flex align-items-center">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                        <div>
+                            <h3>Extended Preparation Time</h3>
+                            <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+                        </div>
+                    </div>
+                    <ul class="nav nav-tabs d-flex align-items-center justify-content-center" id="myTab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="Ingredients-tab" data-bs-toggle="tab"
+                                data-bs-target="#Ingredients-tab-pane" type="button" role="tab"
+                                aria-controls="Ingredients-tab-pane" aria-selected="true"><i class="fa-solid fa-list-check"></i> Ingredients</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="Instructions-tab" data-bs-toggle="tab"
+                                data-bs-target="#Instructions-tab-pane" type="button" role="tab"
+                                aria-controls="Instructions-tab-pane" aria-selected="false"><i class="fa-solid fa-book-open"></i> Instructions</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="Nutrition-tab" data-bs-toggle="tab"
+                                data-bs-target="#Nutrition-tab-pane" type="button" role="tab"
+                                aria-controls="Nutrition-tab-pane" aria-selected="false"> <i class="fa-solid fa-chart-pie"></i> Nutrition</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="Chefs-Tips-tab" data-bs-toggle="tab"
+                                data-bs-target="#Chefs-Tips-tab-pane" type="button" role="tab"
+                                aria-controls="Chefs-Tips-tab-pane" aria-selected="false"><i class="fa-solid fa-lightbulb"></i> Chef's Tips</button>
+                        </li>
+                    </ul>
+                    <div class="tab-content" id="myTabContent">
+                        <div class="tab-pane fade show active" id="Ingredients-tab-pane" role="tabpanel"
+                            aria-labelledby="Ingredients-tab" tabindex="0">
+                            <div class="box-grident rounded-4 p-4 ">
+                                <p> <span>1</span> 3 large eggplants, sliced</p>
+                                <p> <span>2</span> 500g ground lamb</p>
+                                <p> <span>3</span> 400g canned tomatoes</p>
+                                <p> <span>4</span> 1 onion, diced</p>
+                                <p> <span>5</span> 3 cloves garlic, minced</p>
+                                <p> <span>6</span> 500ml béchamel sauce</p>
+                                <p> <span>7</span> 100g parmesan cheese</p>
+                                <p> <span>8</span> Cinnamon and oregano</p>
+                                <p> <span>9</span> Olive oil</p>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="Instructions-tab-pane" role="tabpanel"
+                            aria-labelledby="Instructions-tab" tabindex="0">
+                            <div class="box-instructions rounded-4 p-4">
+                                <p> <span>1</span> Slice eggplants, salt them, and let sit for 30 minutes. Rinse and pat
+                                    dry.</p>
+                                <p> <span>2</span>
+                                    Brush eggplant slices with olive oil, grill or bake until softened.</p>
+
+                                <p> <span>3</span>
+                                    Cook ground lamb with onion and garlic. Add tomatoes, cinnamon, oregano. Simmer 20
+                                    minutes.</p>
+                                <p> <span>4</span> Preheat oven to 180°C (350°F).</p>
+                                <p> <span>5</span>
+                                    Layer in baking dish: eggplant, meat sauce, eggplant, meat sauce. Top with béchamel
+                                    and parmesan.
+                                </p>
+                                <p> <span>6</span>
+                                    Bake for 45 minutes until golden. Let rest 15 minutes before serving.</p>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="Nutrition-tab-pane" role="tabpanel"
+                            aria-labelledby="Nutrition-tab" tabindex="0">
+                            <div class="box-nutrution  d-flex gap-3">
+                                <div class="inner-box p-3 rounded-4
+                                                              d-flex align-items-center justify-content-between">
+                                    <div class="d-flex align-items-center justify-content-center">
+                                        <div class="box-icon-2">
+                                            <i class="fa-solid fa-fire"></i>
+                                        </div>
+                                        <span>Calories</span>
+                                    </div>
+                                    <p>580 kcal</p>
+                                </div>
+                                <div class="inner-box p-3 rounded-4
+             d-flex align-items-center justify-content-between">
+                                    <div class="d-flex align-items-center justify-content-center">
+                                        <div class="box-icon-2 blue-span">
+                                            <i class="fa-solid fa-dumbbell"></i>
+                                        </div>
+                                        <span>Protein</span>
+                                    </div>
+                                    <p>36g</p>
+                                </div>
+                            </div>
+                            <div class="box-nutrution   d-flex gap-3 mt-3">
+                                <div class="inner-box p-3 rounded-4
+             d-flex align-items-center justify-content-between">
+                                    <div class="d-flex align-items-center justify-content-center">
+                                        <div class="box-icon-2">
+                                            <i class="fa-solid fa-fire"></i>
+                                        </div>
+                                        <span>Calories</span>
+                                    </div>
+                                    <p>580 kcal</p>
+                                </div>
+                                <div class="inner-box p-3 rounded-4
+             d-flex align-items-center justify-content-between">
+                                    <div class="d-flex align-items-center justify-content-center">
+                                        <div class="box-icon-2 blue-span">
+                                            <i class="fa-solid fa-dumbbell"></i>
+                                        </div>
+                                        <span>Protein</span>
+                                    </div>
+                                    <p>36g</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="Chefs-Tips-tab-pane" role="tabpanel"
+                            aria-labelledby="Chefs-Tips-tab" tabindex="0">
+                            <div class="box-tips rounded-4 p-4 ">
+                                <div class="box-error bage  rounded-4">
+                                    <p> <span><i class="special fa-solid fa-check"></i></span> Salt eggplant to remove
+                                        bitterness
+
+                                    </p>
+                                </div>
+                                <div class="box-error bage  rounded-4">
+                                    <p> <span><i class="special fa-solid fa-check"></i></span> Don't skip the resting
+                                        time - it helps
+                                        set the layers</p>
+                                </div>
+                                <div class="box-error bage rounded-4">
+                                    <p> <span><i class="special fa-solid fa-check"></i></span> Use ground beef if lamb
+                                        is unavailable
+                                    </p>
+                                </div>
+                                <div class="box-error bage  rounded-4">
+                                    <p> <span><i class="special fa-solid fa-check"></i></span> Make ahead and reheat for
+                                        easier serving
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                   <div class="parent-btn">
+                     <button class="btn rounded-4"><i class="fa-solid fa-repeat"></i> Try Anather Resipe</button>
+                   </div>
+                </div>
+            </div>
+        </div> -->
+
+    </main>
+    <!-- end-main -->
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
